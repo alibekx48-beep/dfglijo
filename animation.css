@@ -1,0 +1,118 @@
+body, html{
+    scroll-behavior: smooth;
+}
+.card-icon{
+    animation: autorotate both ;
+    animation-timeline: view();
+}
+@keyframes autorotate {
+    from {
+        transform: rotate(360deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+}
+.i1 {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: smoothIn 1s ease forwards;
+}
+
+@keyframes smoothIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.i2 {
+    animation: verticalMove 2s ease-in-out infinite;
+}
+
+@keyframes verticalMove {
+    0%, 100% {
+         transform: translateY(0); 
+        }
+    50% {
+         transform: translateY(-15px); 
+        }
+}
+.i3 {
+    animation: spin 2s linear infinite;
+}
+@keyframes spin {
+    from {
+         transform: rotate(0deg); 
+        }
+    to {
+         transform: rotate(360deg); 
+        }
+}
+.i4 {
+    transform: scale(0.7);
+    animation: zoomIn 0.8s ease-out forwards;
+}
+
+@keyframes zoomIn {
+    to {
+        transform: scale(1);
+    }
+}
+.i5 {
+    animation: elastic 1.2s ease-out forwards;
+}
+
+@keyframes elastic {
+    0%   {
+         transform: scale(0.5); 
+        }
+    60%  {
+         transform: scale(1.1); 
+        }
+    80%  {
+         transform: scale(0.95); 
+        }
+    100% { 
+        transform: scale(1); 
+    }
+}
+.hero-title {
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: bounce; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */
+}
+    .box-1 {
+    animation: spin 5s linear infinite;
+}
+@keyframes spin {
+    from {
+         transform: rotate(0deg); 
+        }
+    to {
+         transform: rotate(360deg); 
+        }
+}
+.box-2 {
+    animation: verticalMove 2s ease-in-out infinite;
+}
+
+@keyframes verticalMove {
+    0%, 100% {
+         transform: translateY(0); 
+        }
+    50% {
+         transform: translateY(-15px); 
+        }
+}
+.box-3 {
+    transform: scale(0.7);
+    animation: zoomIn 0.8s ease-out forwards;
+}
+
+@keyframes zoomIn {
+    to {
+        transform: scale(1);
+    }
+}
